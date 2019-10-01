@@ -27,7 +27,7 @@ const localKnownSources = new KnownSourcesDexie();
 const cacheService = new CacheDexie();
 ```
 
-3. In a JavaScript file, configure and load the appropriate modules.
+3. Configure and load the appropriate modules.
 
 ```javascript
 const uprtclModule = new UprtclModule({ source: uprtclProvider, knownSources: knownSources });
