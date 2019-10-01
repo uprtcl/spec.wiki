@@ -12,12 +12,4 @@ The Cortex framework is a set of primitives, building blocks and tools that help
 
 ## Modules
 
-# Core modules
-
-## Pattern registry module
-
-## Lens module
-
-## Redux module
-
-## TBW
+This is a list of the [core modules](https://github.com/uprtcl/spec/wiki/Core-Cortex-modules/).
