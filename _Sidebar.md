@@ -1,13 +1,9 @@
-# What is the _Prtcl?
+- What is the _Prtcl?
+  - Glossary
 
-## Glossary
+- Technology Stack
+  - The Cortex framework
 
-# Technology Stack
-
-## The Cortex framework
-
-# For developers
-
-## How can I integrate the _Prtcl in my apps?
-
-## How can I build modules with Cortex?
+- For developers
+  - How can I integrate the _Prtcl in my apps?
+  - How can I build modules with Cortex?
