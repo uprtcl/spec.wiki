@@ -5,7 +5,7 @@
 
 [What are Evees?](https://github.com/uprtcl/spec/wiki/What-are-Evees%3F)
 
-Glossary
+[Glossary](https://github.com/uprtcl/spec/wiki/Glossary)
 
 ### Overview
 [Technology Stack](https://github.com/uprtcl/spec/wiki/Technology-Stack)
