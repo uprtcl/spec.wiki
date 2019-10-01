@@ -16,10 +16,10 @@
 
 * **Pattern**: a trait that a piece of content can implement. Each pattern specifies how a kind of content can behave. The core building block of the Cortex framework.
 
-* Lens: web component capable of rendering a specific pattern.
+* **Lens**: web component capable of rendering a specific pattern.
 
-* Source: a service capable of retrieving content-addressable objects from their hash.
+* **Source**: a service capable of retrieving content-addressable objects from their hash.
 
 * **Provider**: a source that is also capable of creating or modifying objects.
 
-* Module: group of patterns, lenses, sources and providers that work together.
+* **Module**: group of patterns, lenses, sources and providers that work together.
