@@ -1,7 +1,7 @@
 ### Introduction
-[What is the _Prtcl?](https://github.com/uprtcl/spec/wiki/What-is-the-_Prtcl%3F)
-
 [Why the _Prtcl?](https://github.com/uprtcl/spec/wiki/Why-the-_Prtcl%3F)
+
+[What is the _Prtcl?](https://github.com/uprtcl/spec/wiki/What-is-the-_Prtcl%3F)
 
 [What are Evees?](https://github.com/uprtcl/spec/wiki/What-are-Evees%3F)
 
