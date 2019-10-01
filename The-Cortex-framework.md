@@ -26,4 +26,14 @@ A module is an aggregation of patterns, lenses and services that are able to wor
 
 ### Core modules
 
-This is a list of the [core modules](https://github.com/uprtcl/spec/wiki/Core-Cortex-modules/).
+This is a list of the core modules:
+
+## Pattern registry module
+
+## Lens module
+
+## _Prtcl module
+
+## Redux module
+
+## TBW
