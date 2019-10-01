@@ -55,4 +55,8 @@ orchestrator
   )
 ```
 
-TBW
+4. Instantiate the `pattern-renderer` element with a newly created hash.
+
+```html
+<pattern-renderer hash="HASH"></pattern-renderer>
+```
