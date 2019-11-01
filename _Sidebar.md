@@ -7,7 +7,7 @@
 
 [Technology Stack](https://github.com/uprtcl/spec/wiki/Technology-Stack)
 
-[The Cortex framework](https://github.com/uprtcl/spec/wiki/The-Cortex-framework)
+[The Cortex framework](https://uprtcl.github.io/js-uprtcl/modules/_uprtcl_cortex.html)
 
 [Glossary](https://github.com/uprtcl/spec/wiki/Glossary)
 
