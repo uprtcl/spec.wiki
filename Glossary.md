@@ -20,6 +20,6 @@
 
 * **Source**: a service capable of retrieving content-addressable objects from their hash.
 
-* **Provider**: a source that is also capable of creating or modifying objects.
+* **Provider**: a service capable of creating or modifying objects.
 
 * **Module**: group of patterns, lenses, sources and providers that work together.
