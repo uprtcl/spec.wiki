@@ -14,7 +14,9 @@
 
 * **Cortex**: framework in charge of interpreting Evees, make their content interoperable and rendering their content in different ways.
 
-* **Pattern**: a trait that a piece of content can implement. Each pattern specifies how a kind of content can behave. The core building block of the Cortex framework.
+* **Entity**: a concrete type of schema. For example: TextNode, Tasks, Event...
+
+* **Pattern**: a trait that an entity can implement. Each pattern specifies how a kind of content can behave. The core building block of the Cortex framework. For example: DatePattern, LinkedPattern, etc...
 
 * **Lens**: web component capable of rendering a specific pattern.
 
