@@ -1,16 +1,13 @@
-### Overview
-[Why the _Prtcl?](https://github.com/uprtcl/spec/wiki/Why-the-_Prtcl%3F)
+### _Prtc Basic Documentation
 
-[What is the _Prtcl?](https://github.com/uprtcl/spec/wiki/What-is-the-_Prtcl%3F)
+[Home](https://github.com/uprtcl/spec/wiki/Why-the-_Prtcl%3F)
 
-[What are Evees?](https://github.com/uprtcl/spec/wiki/What-are-Evees%3F)
+[Introduction](https://github.com/uprtcl/spec/wiki/Why-the-_Prtcl%3F)
 
-[Technology Stack](https://github.com/uprtcl/spec/wiki/Technology-Stack)
-
-[The Cortex framework](https://uprtcl.github.io/js-uprtcl/modules/_uprtcl_cortex.html)
-
-[Glossary](https://github.com/uprtcl/spec/wiki/Glossary)
+[Glossary](https://github.com/uprtcl/spec/wiki/Why-the-_Prtcl%3F)
 
 ### External resources
 
-[https://uprtcl.io](https://uprtcl.io)
+[Landing Page](https://uprtcl.io)
+
+[Telegram Channel](https://t.me/joinchat/F5CuUBQMjbKTxLkWTd_jDg)
