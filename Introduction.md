@@ -47,7 +47,7 @@ This is what The Cortex Framework do. Its a generic framework for specifying fro
 - One-object-multiple-apps (OOMA): One type of object is rendered and manipulated in different applications.
 - One-app-multiple-objects (OAMO): One application is able to render and manipulate objects of different types. 
 
-Cortex is built around the concept of patterns: a duck-type-like dynamic typing system that associate a given *behavior* to entities with that fufill a given *condition* on its data structure or value.
+Cortex is built around the concept of patterns: a duck-type-like dynamic typing system that associate a given *behavior* to entities that fufill a given *condition* on its data structure or value.
 
 To learn more about Cortex see the [`js-uprtcl` documentation](https://github.com/uprtcl/js-uprtcl/wiki).
 
