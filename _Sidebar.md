@@ -1,10 +1,10 @@
 ### _Prtc Basic Documentation
 
-[Home](https://github.com/uprtcl/spec/wiki/Why-the-_Prtcl%3F)
+[Home](https://github.com/uprtcl/spec/wiki)
 
-[Introduction](https://github.com/uprtcl/spec/wiki/Why-the-_Prtcl%3F)
+[Introduction](https://github.com/uprtcl/spec/wiki/Introduction)
 
-[Glossary](https://github.com/uprtcl/spec/wiki/Why-the-_Prtcl%3F)
+[Glossary](https://github.com/uprtcl/spec/wiki/Glossary)
 
 ### External resources
 
