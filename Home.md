@@ -14,6 +14,3 @@ Here is a list of available resources for you to start learning about _Prtcl:
 
 [**[API Reference](https://uprtcl.github.io/js-uprtcl/)**]: The `js-uprtl` API reference. Useful once you are familiar with the tools and are looking for in-depth technical resources.
 
-[**[Spec](https://github.com/uprtcl/spec)**]: The technical specification of what constitutes an Evee. You would probably need to look at this if you plan to develop new core _Prtcl tools or service providers.
-
-
