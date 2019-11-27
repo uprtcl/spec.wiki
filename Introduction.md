@@ -22,7 +22,7 @@ To achieve this, frontend applications and backend service should start handling
 
 ## What is _Prtcl
 
-_Prtcl is built on top of a few main pillars: Evees, the Cortex Framework, and Service Providers.
+_Prtcl is built on top of three main pillars: Evees, the Cortex Framework, and Service Providers.
 
 ### Evees
 
@@ -42,10 +42,12 @@ Web applications and backend services are, usually, strongly coupled with the da
 
 One challenge to achieving the _Prtcl vision is, therefore, to develop applications that can dynamically render and manipulate objects having different data structures. This needs to be achieved, however, without forcing strong restrictions on app developers about the type of data and operations they can perform on their apps.
 
-This is what The Cortex Framework does. Its a generic framework for specifying frontend functionalities around *Entities* (data objects). With Cortex:
+This is what The Cortex Framework does. Its a generic framework for specifying frontend functionalities around *Entities* (data objects). 
 
-- One-object-multiple-apps (OOMA): One type of object is rendered and manipulated in different applications.
-- One-app-multiple-objects (OAMO): One application is able to render and manipulate objects of different types. 
+With Cortex its possible to have:
+
+- One-object-multiple-apps (OOMA), i.e. one type of object is rendered and manipulated in different applications.
+- One-app-multiple-objects (OAMO), i.e. one application is able to render and manipulate objects of different types. 
 
 Cortex is built around the concept of patterns: a duck-type-like dynamic typing system that associates a given *behavior* to entities that fulfill a given *condition* on its data structure or value.
 
